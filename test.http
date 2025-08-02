@@ -1,0 +1,97 @@
+### Teste básico
+GET http://localhost:8080/
+Content-Type: application/json
+
+###
+
+### Health check
+GET http://localhost:8080/health
+Content-Type: application/json
+
+###
+
+### Teste com ID
+GET http://localhost:8080/test/123
+Content-Type: application/json
+
+###
+
+### Teste com token abc123 (limite: 100 req/s)
+GET http://localhost:8080/
+API_KEY: abc123
+Content-Type: application/json
+
+###
+
+### Teste com token def456 (limite: 50 req/s)
+GET http://localhost:8080/
+API_KEY: def456
+Content-Type: application/json
+
+###
+
+### Teste com token inválido (usa limite por IP)
+GET http://localhost:8080/
+API_KEY: invalid-token
+Content-Type: application/json
+
+###
+
+### Múltiplas requisições para testar rate limit (execute várias vezes rapidamente)
+GET http://localhost:8080/
+Content-Type: application/json
+
+###
+
+GET http://localhost:8080/
+Content-Type: application/json
+
+###
+
+GET http://localhost:8080/
+Content-Type: application/json
+
+###
+
+GET http://localhost:8080/
+Content-Type: application/json
+
+###
+
+GET http://localhost:8080/
+Content-Type: application/json
+
+###
+
+GET http://localhost:8080/
+Content-Type: application/json
+
+###
+
+GET http://localhost:8080/
+Content-Type: application/json
+
+###
+
+GET http://localhost:8080/
+Content-Type: application/json
+
+###
+
+GET http://localhost:8080/
+Content-Type: application/json
+
+###
+
+GET http://localhost:8080/
+Content-Type: application/json
+
+###
+
+GET http://localhost:8080/
+Content-Type: application/json
+
+###
+
+GET http://localhost:8080/
+Content-Type: application/json
